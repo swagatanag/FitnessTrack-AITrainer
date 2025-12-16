@@ -1,0 +1,4 @@
+age,height,weight,bmi,goal,activity_level,workout_type,calories
+22,165,62,22.8,weight_loss,low,cardio,300
+25,170,75,25.9,weight_loss,medium,hiit,450
+28,175,70,22.9,muscle_gain,high,strength,500
